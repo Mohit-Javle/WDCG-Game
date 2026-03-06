@@ -131,7 +131,7 @@ const useGameStore = create((set, get) => ({
         if (token) {
             try {
                 const { default: api } = await import('../utils/api');
-                await api.post('/cards', generatedCharacter);
+                await api.post('cards', generatedCharacter);
             } catch (err) {
                 console.error("Failed to sync card to backend:", err);
             }
@@ -148,7 +148,7 @@ const useGameStore = create((set, get) => ({
             try {
                 console.log("Calling DELETE /api/cards...");
                 const { default: api } = await import('../utils/api');
-                const res = await api.delete('/cards');
+                const res = await api.delete('cards');
                 console.log("Backend response:", res.data);
             } catch (err) {
                 console.error("Failed to clear backend gallery:", err);
@@ -167,7 +167,7 @@ const useGameStore = create((set, get) => ({
 
         try {
             const { default: api } = await import('../utils/api');
-            const res = await api.get('/cards');
+            const res = await api.get('cards');
             set({ gallery: res.data });
             localStorage.setItem('wheelOfDestinyGallery', JSON.stringify(res.data));
         } catch (err) {

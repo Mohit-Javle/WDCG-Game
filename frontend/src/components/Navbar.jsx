@@ -10,7 +10,7 @@ const Navbar = () => {
 
     return (
         <>
-            <nav className="fixed top-0 left-0 w-full z-[100] px-6 py-4 flex justify-between items-center pointer-events-auto">
+            <nav className="fixed top-0 left-0 w-full z-[100] px-4 md:px-6 py-3 md:py-4 flex justify-between items-center pointer-events-auto bg-[#050510]/80 backdrop-blur-md border-b border-white/5">
                 <div className="flex items-center gap-2">
                     <Sparkles className="text-gold animate-pulse" size={24} />
                     <span className="font-cinzel text-xl text-white tracking-widest hidden md:block">WDCG</span>
